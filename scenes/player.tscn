@@ -1,0 +1,430 @@
+[gd_scene format=3 uid="uid://cl8llrxqgxfkd"]
+
+[ext_resource type="Script" uid="uid://bpdyd2klo8kcr" path="res://scripts/player.gd" id="1_player"]
+[ext_resource type="Texture2D" uid="uid://2iv1wqwrob5k" path="res://assets/Fighter/Down/Ikarus Maxima_RD-1.png" id="2_a38lo"]
+[ext_resource type="Texture2D" uid="uid://dfbbll4kktmyi" path="res://assets/Assassin/down/ClinCent Character down1.png" id="2_bj30b"]
+[ext_resource type="Texture2D" uid="uid://dkmi6lcryo20t" path="res://assets/Fighter/Down/Ikarus Maxima_RD-2.png" id="3_4ni07"]
+[ext_resource type="Texture2D" uid="uid://ce0eirpm8y4q" path="res://assets/Assassin/down/ClinCent Character down2.png" id="3_jc3p3"]
+[ext_resource type="Texture2D" uid="uid://c5b1d13jgmesk" path="res://assets/Assassin/down/ClinCent Character down3.png" id="4_hax0n"]
+[ext_resource type="Texture2D" uid="uid://dbktwr8wi782d" path="res://assets/Fighter/Down/Ikarus Maxima_RD-3.png" id="4_l71n6"]
+[ext_resource type="Texture2D" uid="uid://dkx5aponcxkbi" path="res://assets/Fighter/Down/Ikarus Maxima_RD-4.png" id="5_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://844bhorrvlb6" path="res://assets/Assassin/left/ClinCent Character left1.png" id="5_t4otl"]
+[ext_resource type="Texture2D" uid="uid://bmqggd3xxw7du" path="res://assets/Assassin/left/ClinCent Character left2.png" id="6_j2b1d"]
+[ext_resource type="Texture2D" uid="uid://dhibsqytf7vim" path="res://assets/Fighter/Left/Ikarus Maxima_RL-1.png" id="6_ujl30"]
+[ext_resource type="Texture2D" uid="uid://bgag08vy1dtv7" path="res://assets/Fighter/Left/Ikarus Maxima_RL-2.png" id="7_31cv2"]
+[ext_resource type="Texture2D" uid="uid://cxhmxwiqnqu6v" path="res://assets/Assassin/left/ClinCent Character left3.png" id="7_cs1tg"]
+[ext_resource type="Texture2D" uid="uid://dex2vpawkfv3" path="res://assets/Assassin/right/ClinCent Character right1.png" id="8_2dvfe"]
+[ext_resource type="Texture2D" uid="uid://fo0585u5utiw" path="res://assets/Fighter/Left/Ikarus Maxima_RL-3.png" id="8_pf23h"]
+[ext_resource type="Texture2D" uid="uid://bdqo6pfxss55u" path="res://assets/Fighter/Left/Ikarus Maxima_RL-4.png" id="9_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://b3xq66xdyqypx" path="res://assets/Assassin/right/ClinCent Character right2.png" id="9_giy8y"]
+[ext_resource type="Texture2D" uid="uid://crubmwj5mcshk" path="res://assets/Assassin/right/ClinCent Character right3.png" id="10_fdfoy"]
+[ext_resource type="Texture2D" uid="uid://df5b7te7nnac0" path="res://assets/Fighter/Left/Ikarus Maxima_RL-5.png" id="10_wqfne"]
+[ext_resource type="Texture2D" uid="uid://l0ylh6nfxrhd" path="res://assets/Assassin/up/ClinCent Character up1.png" id="11_hhpqf"]
+[ext_resource type="Texture2D" uid="uid://7xxbhidc5fbi" path="res://assets/Fighter/Left/Ikarus Maxima_RL-6.png" id="11_wnwbv"]
+[ext_resource type="Texture2D" uid="uid://dp4b1ckm4kqtl" path="res://assets/Assassin/up/ClinCent Character up2.png" id="12_g5jhy"]
+[ext_resource type="Texture2D" uid="uid://bfuc5iibnhyt2" path="res://assets/Fighter/Right/Ikarus Maxima_RR-1.png" id="12_gl8cc"]
+[ext_resource type="Texture2D" uid="uid://dsfeetncnidxh" path="res://assets/Fighter/Right/Ikarus Maxima_RR-2.png" id="13_487ah"]
+[ext_resource type="Texture2D" uid="uid://cq3vbe5cexoip" path="res://assets/Assassin/up/ClinCent Character up3.png" id="13_holxr"]
+[ext_resource type="Texture2D" uid="uid://d0mwru3gk0wco" path="res://assets/Fighter/Right/Ikarus Maxima_RR-3.png" id="14_md1ol"]
+[ext_resource type="Texture2D" uid="uid://coxxsltq3mjb5" path="res://assets/Assassin/up/ClinCent Character up4.png" id="14_mx1m4"]
+[ext_resource type="Texture2D" uid="uid://v2njphddjbei" path="res://assets/Fighter/Right/Ikarus Maxima_RR-4.png" id="15_bj30b"]
+[ext_resource type="Texture2D" uid="uid://hd4t5144nl6q" path="res://assets/Mage/Down/madDoctor(walking)1.png" id="15_qk6i7"]
+[ext_resource type="Texture2D" uid="uid://dqduh4ftgv1ir" path="res://assets/Mage/Down/madDoctor(walking)2.png" id="16_6c3st"]
+[ext_resource type="Texture2D" uid="uid://v7r4ryhfl1qp" path="res://assets/Fighter/Right/Ikarus Maxima_RR-5.png" id="16_jc3p3"]
+[ext_resource type="Texture2D" uid="uid://8rif6vmwh0v5" path="res://assets/Mage/Down/madDoctor(walking)3.png" id="17_1da1t"]
+[ext_resource type="Texture2D" uid="uid://b5i47fyscew4y" path="res://assets/Fighter/Right/Ikarus Maxima_RR-6.png" id="17_hax0n"]
+[ext_resource type="Texture2D" uid="uid://bx25afg1gxxku" path="res://assets/Mage/Left/madDoctor_sideview(walking_left)1.png" id="18_p21yu"]
+[ext_resource type="Texture2D" uid="uid://ctt0h0l6fdir3" path="res://assets/Fighter/Up/Ikarus Maxima_RU-1.png" id="18_t4otl"]
+[ext_resource type="Texture2D" uid="uid://byvufrw8j4d0s" path="res://assets/Mage/Left/madDoctor_sideview(walking_left)2.png" id="19_irpag"]
+[ext_resource type="Texture2D" uid="uid://cpgqri2nmggrw" path="res://assets/Fighter/Up/Ikarus Maxima_RU-2.png" id="19_j2b1d"]
+[ext_resource type="Texture2D" uid="uid://bs1uqmm0q07ab" path="res://assets/Mage/Left/madDoctor_sideview(walking_left)3.png" id="20_bpsgo"]
+[ext_resource type="Texture2D" uid="uid://cm26k465npxox" path="res://assets/Fighter/Up/Ikarus Maxima_RU-3.png" id="20_cs1tg"]
+[ext_resource type="Texture2D" uid="uid://ct1hlhq5f4vh5" path="res://assets/Fighter/Up/Ikarus Maxima_RU-4.png" id="21_2dvfe"]
+[ext_resource type="Texture2D" uid="uid://bmqn10m2dkpw6" path="res://assets/Mage/Right/madDoctor_sideview(walking_right)1.png" id="21_jx8is"]
+[ext_resource type="Texture2D" uid="uid://d3kwj3hnf7ioa" path="res://assets/Fighter/Up/Ikarus Maxima_RU-5.png" id="22_giy8y"]
+[ext_resource type="Texture2D" uid="uid://dykjkqpwpnj4o" path="res://assets/Mage/Right/madDoctor_sideview(walking_right)2.png" id="22_vx63k"]
+[ext_resource type="Texture2D" uid="uid://sx6jbychgv2o" path="res://assets/Mage/Right/madDoctor_sideview(walking_right)3.png" id="23_lw0jh"]
+[ext_resource type="Texture2D" uid="uid://b5r5x742r4gjd" path="res://assets/Ranger/Down/front1.png" id="24_ry8ed"]
+[ext_resource type="Texture2D" uid="uid://c4xfu34jcsdq8" path="res://assets/Ranger/Down/front2.png" id="25_au8ao"]
+[ext_resource type="Texture2D" uid="uid://bnu6xvg5jvrgl" path="res://assets/Ranger/Down/front3.png" id="26_w5j5w"]
+[ext_resource type="Texture2D" uid="uid://djnb7h2s8cxs1" path="res://assets/Ranger/Down/front4.png" id="27_cbf1i"]
+[ext_resource type="Texture2D" uid="uid://rjr7ipyvpi0" path="res://assets/Ranger/Left/sideleft1.png" id="28_4vfid"]
+[ext_resource type="Texture2D" uid="uid://b55cn0yrut2ww" path="res://assets/Ranger/Left/sideleft2.png" id="29_ljgr3"]
+[ext_resource type="Texture2D" uid="uid://c4gngobc0vbqi" path="res://assets/Ranger/Left/sideleft3.png" id="30_fr8ja"]
+[ext_resource type="Texture2D" uid="uid://5btmt3t10bir" path="res://assets/Ranger/Left/sideleft4.png" id="31_gvmy4"]
+[ext_resource type="Texture2D" uid="uid://cvv5bxdrbjang" path="res://assets/Ranger/Right/side1.png" id="32_fcu33"]
+[ext_resource type="Texture2D" uid="uid://difgu16sg2btf" path="res://assets/Ranger/Right/side2.png" id="33_qmsq4"]
+[ext_resource type="Texture2D" uid="uid://d2nhyyca83pyh" path="res://assets/Ranger/Right/side3.png" id="34_5vs2b"]
+[ext_resource type="Texture2D" uid="uid://bud2875uxwaeb" path="res://assets/Ranger/Right/side4.png" id="35_a7i4v"]
+[ext_resource type="Texture2D" uid="uid://qba4sdpyme36" path="res://assets/Ranger/Right/side5.png" id="36_b5l0c"]
+[ext_resource type="Texture2D" uid="uid://clsvjlulx56og" path="res://assets/Ranger/Up/back1.png" id="37_2a33p"]
+[ext_resource type="Texture2D" uid="uid://ccf612wwsoh1f" path="res://assets/Ranger/Up/back2.png" id="38_reqs7"]
+[ext_resource type="Texture2D" uid="uid://b5dvsn487sx43" path="res://assets/Ranger/Up/back3.png" id="39_2yjfb"]
+[ext_resource type="Texture2D" uid="uid://dhtouaj6llrag" path="res://assets/Ranger/Up/back4.png" id="40_dnnjp"]
+[ext_resource type="Texture2D" uid="uid://crp4ghitye1d8" path="res://assets/Ranger/Up/back5.png" id="41_wqna8"]
+[ext_resource type="Texture2D" uid="uid://lnx4hw48lebm" path="res://assets/Tank/Down/Tank-front 1.png" id="42_l7gmo"]
+[ext_resource type="Texture2D" uid="uid://ps0hy7jdwrfl" path="res://assets/Tank/Down/Tank-front 2.png" id="43_kft7l"]
+[ext_resource type="Texture2D" uid="uid://c4j8hs4cesox6" path="res://assets/Tank/Down/Tank-front 3.png" id="44_2s4os"]
+[ext_resource type="Texture2D" uid="uid://cpte48s612r1j" path="res://assets/Tank/Down/Tank-front 4.png" id="45_2em0j"]
+[ext_resource type="Texture2D" uid="uid://be078mv3hkgsu" path="res://assets/Tank/Down/Tank-front 5.png" id="46_qe2k6"]
+[ext_resource type="Texture2D" uid="uid://dkw03q70ujcby" path="res://assets/Tank/Left/Tank-left 1.png" id="47_edwuo"]
+[ext_resource type="Texture2D" uid="uid://di450r7humw5k" path="res://assets/Tank/Left/Tank-left 2.png" id="48_5eiju"]
+[ext_resource type="Texture2D" uid="uid://d4kl4ryccer6q" path="res://assets/Tank/Left/Tank-left 3.png" id="49_uukdq"]
+[ext_resource type="Texture2D" uid="uid://8quprjp2r5cu" path="res://assets/Tank/Right/Tank-right 1.png" id="50_3k3j0"]
+[ext_resource type="Texture2D" uid="uid://mbl5i8mg6l50" path="res://assets/Tank/Right/Tank-right 2.png" id="51_0bpox"]
+[ext_resource type="Texture2D" uid="uid://mv0x0b3o3sbh" path="res://assets/Tank/Right/Tank-right 3.png" id="52_5c21n"]
+[ext_resource type="Texture2D" uid="uid://b2yuv0eo6sk7h" path="res://assets/Tank/Up/Tank-back 1.png" id="53_e8m1u"]
+[ext_resource type="Texture2D" uid="uid://b1k42sji82ab8" path="res://assets/Tank/Up/Tank-back 2.png" id="54_77pet"]
+[ext_resource type="Texture2D" uid="uid://6nnnh4y55vdw" path="res://assets/Tank/Up/Tank-back 3.png" id="55_tlhxf"]
+[ext_resource type="Texture2D" uid="uid://by0aqiw2cd0kp" path="res://assets/Tank/Up/Tank-back 4.png" id="56_hrkfm"]
+[ext_resource type="Texture2D" uid="uid://d2sf7t27li72s" path="res://assets/Tank/Up/Tank-back 5.png" id="57_oxcmq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fdfoy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bj30b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jc3p3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hax0n")
+}],
+"loop": true,
+"name": &"assassin_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_t4otl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_j2b1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_cs1tg")
+}],
+"loop": true,
+"name": &"assassin_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_2dvfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_giy8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fdfoy")
+}],
+"loop": true,
+"name": &"assassin_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_hhpqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_g5jhy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_holxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_mx1m4")
+}],
+"loop": true,
+"name": &"assassin_up",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_qk6i7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_6c3st")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1da1t")
+}],
+"loop": true,
+"name": &"mage_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_p21yu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_irpag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_bpsgo")
+}],
+"loop": true,
+"name": &"mage_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_jx8is")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_vx63k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_lw0jh")
+}],
+"loop": true,
+"name": &"mage_right",
+"speed": 8.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"mage_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_ry8ed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_au8ao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_w5j5w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_cbf1i")
+}],
+"loop": true,
+"name": &"ranger_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_4vfid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_ljgr3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_fr8ja")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_gvmy4")
+}],
+"loop": true,
+"name": &"ranger_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_fcu33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_qmsq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_5vs2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_a7i4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_b5l0c")
+}],
+"loop": true,
+"name": &"ranger_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_2a33p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_reqs7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_2yjfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_dnnjp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_wqna8")
+}],
+"loop": true,
+"name": &"ranger_up",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42_l7gmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_kft7l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_2s4os")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_2em0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_qe2k6")
+}],
+"loop": true,
+"name": &"tank_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("47_edwuo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_5eiju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_uukdq")
+}],
+"loop": true,
+"name": &"tank_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("50_3k3j0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_0bpox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_5c21n")
+}],
+"loop": true,
+"name": &"tank_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("53_e8m1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_77pet")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_tlhxf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_hrkfm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_oxcmq")
+}],
+"loop": true,
+"name": &"tank_up",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_a38lo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4ni07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_l71n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ke2ow")
+}],
+"loop": true,
+"name": &"warrior_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_dt7fs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wqfne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wnwbv")
+}],
+"loop": true,
+"name": &"warrior_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_gl8cc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_487ah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_md1ol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bj30b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_jc3p3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_hax0n")
+}],
+"loop": true,
+"name": &"warrior_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_t4otl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_j2b1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_cs1tg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_2dvfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_giy8y")
+}],
+"loop": true,
+"name": &"warrior_up",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hhpqf"]
+radius = 17.0
+height = 68.0
+
+[node name="Player" type="CharacterBody2D" unique_id=153314577]
+collision_layer = 2
+script = ExtResource("1_player")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=789892330]
+scale = Vector2(2.75, 2.625)
+sprite_frames = SubResource("SpriteFrames_fdfoy")
+animation = &"mage_right"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1404102519]
+shape = SubResource("CapsuleShape2D_hhpqf")

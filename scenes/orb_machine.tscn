@@ -1,0 +1,237 @@
+[gd_scene format=3 uid="uid://bqxfurwsf1v8r"]
+
+[ext_resource type="Texture2D" uid="uid://d2iyqc82oa76a" path="res://assets/Orb Machines/Electric Orb/Electric_cooldown1.png" id="1_1oawm"]
+[ext_resource type="Script" uid="uid://dp2788yu7oywe" path="res://scripts/orb_machine.gd" id="1_lcegc"]
+[ext_resource type="Texture2D" uid="uid://ddm40wb5qg8vu" path="res://assets/Orb Machines/Electric Orb/Electric_cooldown2.png" id="2_lcegc"]
+[ext_resource type="Texture2D" uid="uid://dsulq4lydrrhy" path="res://assets/Orb Machines/Electric Orb/Electric_cooldown3.png" id="3_0uytw"]
+[ext_resource type="Texture2D" uid="uid://cuo310pmrrav3" path="res://assets/Orb Machines/Electric Orb/Electric_cooldown4.png" id="4_8tna1"]
+[ext_resource type="Texture2D" uid="uid://dsco4ws8bxfi8" path="res://assets/Orb Machines/Electric Orb/Electric_cooldown5.png" id="5_clppf"]
+[ext_resource type="Texture2D" uid="uid://bsvkysxx05qty" path="res://assets/Orb Machines/Electric Orb/Electric_cooldown6.png" id="6_i2cew"]
+[ext_resource type="Texture2D" uid="uid://dc3ctoad4kl7d" path="res://assets/Orb Machines/Electric Orb/Electric_cooldown7.png" id="7_nxlf6"]
+[ext_resource type="Texture2D" uid="uid://cogxh5drial04" path="res://assets/Orb Machines/Electric Orb/Electric_cooldown8.png" id="8_vkwvl"]
+[ext_resource type="Texture2D" uid="uid://cx5kdkhlw6cvc" path="res://assets/Orb Machines/Electric Orb/Electric_idle1.png" id="9_yaq8g"]
+[ext_resource type="Texture2D" uid="uid://c6tbjya7laxgo" path="res://assets/Orb Machines/Electric Orb/Electric_idle2.png" id="10_grpve"]
+[ext_resource type="Texture2D" uid="uid://dvmp0ejwt1j5u" path="res://assets/Orb Machines/Electric Orb/Electric_idle3.png" id="11_ek6vp"]
+[ext_resource type="Texture2D" uid="uid://cryvd1yfsc5ej" path="res://assets/Orb Machines/Electric Orb/Electric_idle4.png" id="12_swegk"]
+[ext_resource type="Texture2D" uid="uid://ghhqsonvigu3" path="res://assets/Orb Machines/Ice Orb/Ice_cooldown1.png" id="13_4uabs"]
+[ext_resource type="Texture2D" uid="uid://dujx2604k4kln" path="res://assets/Orb Machines/Ice Orb/Ice_cooldown2.png" id="14_4bjoc"]
+[ext_resource type="Texture2D" uid="uid://b1gieupy876tl" path="res://assets/Orb Machines/Ice Orb/Ice_cooldown3.png" id="15_3r5ab"]
+[ext_resource type="Texture2D" uid="uid://77uaev7bllsc" path="res://assets/Orb Machines/Ice Orb/Ice_cooldown4.png" id="16_7uu0t"]
+[ext_resource type="Texture2D" uid="uid://dp3p7xwume0i2" path="res://assets/Orb Machines/Ice Orb/Ice_idle1.png" id="17_6n3fv"]
+[ext_resource type="Texture2D" uid="uid://epv5xngghpj" path="res://assets/Orb Machines/Ice Orb/Ice_idle2.png" id="18_inegb"]
+[ext_resource type="Texture2D" uid="uid://vur3aaujy458" path="res://assets/Orb Machines/Ice Orb/Ice_idle3.png" id="19_ps23q"]
+[ext_resource type="Texture2D" uid="uid://bm1qblfw5hhcn" path="res://assets/Orb Machines/Ice Orb/Ice_idle4.png" id="20_fwtfl"]
+[ext_resource type="Texture2D" uid="uid://d15dwxsxx0t4x" path="res://assets/Orb Machines/Light Orb/Light_cooldown1.png" id="21_3tve7"]
+[ext_resource type="Texture2D" uid="uid://b0hy53e578b84" path="res://assets/Orb Machines/Light Orb/Light_cooldown2.png" id="22_rrkcm"]
+[ext_resource type="Texture2D" uid="uid://cn1bpn1lthnt" path="res://assets/Orb Machines/Light Orb/Light_cooldown3.png" id="23_c6gs2"]
+[ext_resource type="Texture2D" uid="uid://c587tpbocfk10" path="res://assets/Orb Machines/Light Orb/Light_cooldown4.png" id="24_vossj"]
+[ext_resource type="Texture2D" uid="uid://c17ibk7mq86iu" path="res://assets/Orb Machines/Light Orb/Light_idle1.png" id="25_dafdd"]
+[ext_resource type="Texture2D" uid="uid://c74mwaw6ij0x5" path="res://assets/Orb Machines/Light Orb/Light_idle2.png" id="26_puntl"]
+[ext_resource type="Texture2D" uid="uid://b4wnka1vm0n1i" path="res://assets/Orb Machines/Light Orb/Light_idle3.png" id="27_0l0vq"]
+[ext_resource type="Texture2D" uid="uid://soky21ba0t7b" path="res://assets/Orb Machines/Light Orb/Light_idle4.png" id="28_qsbqp"]
+[ext_resource type="Texture2D" uid="uid://c6j6eepenyajo" path="res://assets/Orb Machines/Water Orb/Water_Cooldown1.png" id="29_auce7"]
+[ext_resource type="Texture2D" uid="uid://cj3v7u8kaoxwb" path="res://assets/Orb Machines/Water Orb/Water_Cooldown2.png" id="30_rxj37"]
+[ext_resource type="Texture2D" uid="uid://btln2tt61r05m" path="res://assets/Orb Machines/Water Orb/Water_Cooldown3.png" id="31_herys"]
+[ext_resource type="Texture2D" uid="uid://bbgv5svx5yuu0" path="res://assets/Orb Machines/Water Orb/Water_Cooldown4.png" id="32_r6ixv"]
+[ext_resource type="Texture2D" uid="uid://dtdnkqlf4uhh5" path="res://assets/Orb Machines/Water Orb/Water_Cooldown5.png" id="33_w7f6x"]
+[ext_resource type="Texture2D" uid="uid://dg2c4agxbkyhs" path="res://assets/Orb Machines/Water Orb/Water_idle1.png" id="34_35x8b"]
+[ext_resource type="Texture2D" uid="uid://b40p04kojrrl7" path="res://assets/Orb Machines/Water Orb/Water_idle2.png" id="35_0jnth"]
+[ext_resource type="Texture2D" uid="uid://betrjftoa3833" path="res://assets/Orb Machines/Water Orb/Water_idle3.png" id="36_sbseg"]
+[ext_resource type="Texture2D" uid="uid://bnhec3o2442p5" path="res://assets/Orb Machines/Water Orb/Water_idle4.png" id="37_u8woa"]
+[ext_resource type="Texture2D" uid="uid://dfeu3opo57vir" path="res://assets/Orb Machines/Water Orb/Water_idle5.png" id="38_nd666"]
+[ext_resource type="Texture2D" uid="uid://c1xxqkb32mlu0" path="res://assets/Orb Machines/Water Orb/Water_idle6.png" id="39_cbdqo"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oixb2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1oawm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_lcegc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0uytw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8tna1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_clppf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_i2cew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nxlf6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_vkwvl")
+}],
+"loop": true,
+"name": &"electric_cooldown",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_yaq8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_grpve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ek6vp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_swegk")
+}],
+"loop": true,
+"name": &"electric_idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_4uabs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4bjoc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_3r5ab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_7uu0t")
+}],
+"loop": true,
+"name": &"ice_cooldown",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_6n3fv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_inegb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ps23q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fwtfl")
+}],
+"loop": true,
+"name": &"ice_idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_3tve7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_rrkcm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_c6gs2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_vossj")
+}],
+"loop": true,
+"name": &"light_cooldown",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_dafdd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_puntl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_0l0vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_qsbqp")
+}],
+"loop": true,
+"name": &"light_idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_auce7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_rxj37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_herys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_r6ixv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_w7f6x")
+}],
+"loop": true,
+"name": &"water_cooldown",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_35x8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_0jnth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_sbseg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_u8woa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_nd666")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_cbdqo")
+}],
+"loop": true,
+"name": &"water_idle",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lcegc"]
+radius = 87.0
+height = 176.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0uytw"]
+radius = 86.0
+height = 176.0
+
+[node name="OrbMachine" type="Area2D" unique_id=1594045567]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_lcegc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1631180823]
+position = Vector2(0.50000286, 0.49999046)
+scale = Vector2(0.382, 0.382)
+sprite_frames = SubResource("SpriteFrames_oixb2")
+animation = &"water_idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1458478577]
+position = Vector2(2, 15)
+shape = SubResource("CapsuleShape2D_lcegc")
+
+[node name="CooldownTimer" type="Timer" parent="." unique_id=1604716273]
+wait_time = 30.0
+one_shot = true
+
+[node name="Wall" type="StaticBody2D" parent="." unique_id=298209471]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall" unique_id=1156517280]
+position = Vector2(2, 15)
+shape = SubResource("CapsuleShape2D_0uytw")
+
+[node name="PickupSound" type="AudioStreamPlayer" parent="." unique_id=1942340500]

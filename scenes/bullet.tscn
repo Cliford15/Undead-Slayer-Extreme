@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://v2o0wm26f2bl"]
+
+[ext_resource type="Script" uid="uid://bnitlnr4ljdbq" path="res://scripts/bullet.gd" id="1_bullet"]
+
+[node name="Bullet" type="Area2D" unique_id=1425086453]
+collision_layer = 8
+collision_mask = 4
+script = ExtResource("1_bullet")

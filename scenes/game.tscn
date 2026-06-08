@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dkx4uc1k1nry4"]
+
+[ext_resource type="Script" uid="uid://d2ecnx0qflc76" path="res://scripts/game.gd" id="1_game"]
+[ext_resource type="PackedScene" uid="uid://bqxfurwsf1v8r" path="res://scenes/orb_machine.tscn" id="2_yqjtg"]
+
+[node name="Game" type="Node2D" unique_id=213950262]
+script = ExtResource("1_game")
+
+[node name="OrbMachine" parent="." unique_id=1594045567 instance=ExtResource("2_yqjtg")]
+position = Vector2(237, 177)
+orb_type = 0
+
+[node name="OrbMachine2" parent="." unique_id=63580540 instance=ExtResource("2_yqjtg")]
+position = Vector2(2231, 202)
+orb_type = 1
+
+[node name="OrbMachine3" parent="." unique_id=600695421 instance=ExtResource("2_yqjtg")]
+position = Vector2(273, 2737)
+orb_type = 2
+
+[node name="OrbMachine4" parent="." unique_id=600825798 instance=ExtResource("2_yqjtg")]
+position = Vector2(2296, 2743)
